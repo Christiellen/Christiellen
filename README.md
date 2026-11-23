@@ -1,6 +1,6 @@
 ### Hi, I'm Christiellen 👋
 
-Data architect based in Brasília, Brazil. I build data platforms that people can trust: lakehouses on Databricks, ETL pipelines in Pentaho Data Integration (PDI), geospatial databases on PostGIS, analytics and dashboards in Power BI and Apache Superset, graphs in Neo4j and, more recently, GenAI agents that answer questions about the data with guardrails in code.
+Data architect based in Brasília, Brazil. I build data platforms that people can trust: lakehouses on Databricks, ETL pipelines in Pentaho Data Integration (PDI), geospatial databases on PostGIS, analytics and dashboards in Power BI and Apache Superset, graphs in Neo4j and, more recently, GenAI agents that answer questions about the data with guardrails in code. I also build back-end systems in Java with Spring Boot, with Angular front-ends, drawing on my years as a systems analyst.
 
 I have 12+ years in IT and 5+ in data, most of them in the public sector, working on data governance, data quality and analytics for the Brazilian Ministry of Justice and Public Security.
 
@@ -16,6 +16,7 @@ Power BI dashboards I worked on for the Brazilian Ministry of Justice and Public
 
 | Dashboard | My role |
 |---|---|
+| [National ID Card (CIN)](https://app.powerbi.com/view?r=eyJrIjoiYWZmMTJhOTUtZGMxNi00MDFlLThiNmItZDcwNThmMGM0MjY3IiwidCI6ImViMDkwNDIwLTQ0NGMtNDNmNy05MWYyLTRiOGRhNmJmZThlMSJ9) | Built from scratch: data model, DAX measures and report. Issuance KPIs, monthly and cumulative trends, and issuance per capita by state. |
 | [Strategic Monitoring 2024-2027](https://app.powerbi.com/view?r=eyJrIjoiNzgyM2Q1Y2UtOGY4NS00MTA4LTk1YTctMWYxYWNiYmU1MDllIiwidCI6ImViMDkwNDIwLTQ0NGMtNDNmNy05MWYyLTRiOGRhNmJmZThlMSJ9) | Built the first version, including the data model and the data refresh pipeline: the ministry's strategic map with views of indicators, projects, SDGs and history. Later maintained by other teams. |
 | [Consumidor.gov.br](https://app.powerbi.com/view?r=eyJrIjoiOGE1NTkzYjUtYzMyZS00NzNiLWE5MTItNzgwMzg2YTM1MWZjIiwidCI6ImViMDkwNDIwLTQ0NGMtNDNmNy05MWYyLTRiOGRhNmJmZThlMSJ9) | Maintenance: fixes and data updates for the public consumer complaints dashboard. |
 
